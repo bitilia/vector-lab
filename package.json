@@ -1,0 +1,41 @@
+{
+  "name": "vector-lab",
+  "version": "0.1.0",
+  "description": "An interactive, step-by-step lesson in how a language model compares two words: real word embeddings as 3D arrows, with the dot product, cosine similarity and angle worked out.",
+  "private": true,
+  "homepage": "https://vectorlab.bitilia.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitilia/vector-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bitilia/vector-lab/issues"
+  },
+  "keywords": [
+    "word-embeddings",
+    "word-vectors",
+    "cosine-similarity",
+    "dot-product",
+    "llm",
+    "nlp",
+    "education",
+    "3d",
+    "visualization",
+    "linear-algebra",
+    "es3d",
+    "sentence-transformers"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@es3d/es3d": "^1.2.3"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
